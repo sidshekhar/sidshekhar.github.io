@@ -11,23 +11,76 @@
     if(t!=='light'&&t!=='dark'){t='dark'}
     d.dataset.theme=t;})();
   </script>
-  <title>Gina · Sid Shekhar</title>
+  <title>Ask Gina, an AI agent with its own wallet · Sid Shekhar</title>
   <meta name="description" content="Gina is agentic wallet infrastructure: an AI agent with its own wallet that trades and automates across 12+ blockchains, Polymarket, Hyperliquid perps, and stocks.">
+  <meta name="author" content="Sid Shekhar">
   <link rel="canonical" href="https://www.sidshekhar.com/gina/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Gina · Sid Shekhar">
+  <meta property="og:title" content="Ask Gina, an AI agent with its own wallet · Sid Shekhar">
   <meta property="og:description" content="Gina is agentic wallet infrastructure: an AI agent with its own wallet that trades and automates across 12+ blockchains, Polymarket, Hyperliquid perps, and stocks.">
   <meta property="og:url" content="https://www.sidshekhar.com/gina/">
+  <meta property="og:site_name" content="Sid Shekhar">
+  <meta property="og:image" content="https://www.sidshekhar.com/images/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sid Shekhar. Co-founder of Ask Gina. AI agents and open evals for finance.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@sidshekhar24">
   <link rel="alternate" type="application/rss+xml" title="Sid Shekhar — Writing" href="https://www.sidshekhar.com/rss.xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="/css/style.css?v=w8">
+  <link rel="stylesheet" href="/css/style.css?v=w9">
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
   <link rel="manifest" href="/images/site.webmanifest">
-  <script src="/js/site.js?v=w8" defer></script>
+  <script src="/js/site.js?v=w9" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://www.sidshekhar.com/gina/#webpage",
+        "url": "https://www.sidshekhar.com/gina/",
+        "name": "Ask Gina, an AI agent with its own wallet · Sid Shekhar",
+        "description": "Gina is agentic wallet infrastructure: an AI agent with its own wallet that trades and automates across 12+ blockchains, Polymarket, Hyperliquid perps, and stocks.",
+        "isPartOf": {
+          "@id": "https://www.sidshekhar.com/#website"
+        },
+        "author": {
+          "@id": "https://www.sidshekhar.com/#person"
+        },
+        "about": {
+          "@type": "Organization",
+          "name": "Ask Gina",
+          "url": "https://www.askgina.ai/",
+          "founder": {
+            "@id": "https://www.sidshekhar.com/#person"
+          }
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Sid Shekhar",
+            "item": "https://www.sidshekhar.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Gina",
+            "item": "https://www.sidshekhar.com/gina/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <!-- header:start -->
@@ -59,8 +112,16 @@
         and over <a href="https://docs.askgina.ai/" target="_blank" rel="noopener">MCP</a>, from ChatGPT,
         Claude, Grok Bot and more.
       </p>
+      <p>
+        To decide which models to trust with real money we built our own evals, and have opened them
+        up as <a href="https://evals.askgina.ai/" target="_blank" rel="noopener">Gina Financial Evals</a>:
+        frontier models scored on spot, perps and prediction-market tasks, with the recorded attempts
+        behind every score.
+      </p>
       <p class="links">
         <a href="https://www.askgina.ai/" target="_blank" rel="noopener">askgina.ai</a>
+        <a href="https://evals.askgina.ai/" target="_blank" rel="noopener">Evals leaderboard</a>
+        <a href="https://github.com/askgina" target="_blank" rel="noopener">GitHub</a>
         <a href="https://www.youtube.com/@ask_gina" target="_blank" rel="noopener">YouTube channel</a>
         <a href="https://www.askgina.ai/blog" target="_blank" rel="noopener">Team blog</a>
       </p>
@@ -74,6 +135,46 @@
         </a>
       </div>
       <p class="yt__caption">Introducing Gina, the original demo.</p>
+    </section>
+
+    <section aria-labelledby="evals">
+      <div class="section-head reveal"><h2 id="evals">Evals</h2></div>
+      <ul class="cards cards--wide">
+            <li class="reveal">
+              <a class="card" href="https://evals.askgina.ai/" target="_blank" rel="noopener">
+                <img class="card__thumb" src="/images/evals-leaderboard.jpg" alt="" loading="lazy" width="1200" height="675">
+                <span class="card__body"><span class="label">Leaderboard</span><span class="card__title">Gina Financial Evals: frontier models on spot, perps and prediction-market tasks</span></span>
+              </a>
+            </li>
+            <li class="reveal" style="--d: 60ms">
+              <a class="card" href="/writing/evaluating-6-llms-for-gina/">
+                <img class="card__thumb" src="/images/writing/gina-llms.jpg" alt="" loading="lazy" width="960" height="540">
+                <span class="card__body"><span class="label">Essay</span><span class="card__title">From conversation to execution: lessons learned evaluating 6+ LLMs for Gina</span></span>
+              </a>
+            </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="open-source">
+      <div class="section-head reveal"><h2 id="open-source">Open source</h2></div>
+      <ul class="cards cards--wide">
+            <li class="reveal">
+              <a class="card card--text" href="https://github.com/askgina/evals" target="_blank" rel="noopener">
+                <span class="card__body"><span class="label">Repo · askgina/evals</span><span class="card__title">Eval tasks, grading rules, runners and the recorded attempts behind each score</span></span>
+              </a>
+            </li>
+            <li class="reveal" style="--d: 60ms">
+              <a class="card card--text" href="https://github.com/askgina/plugins" target="_blank" rel="noopener">
+                <span class="card__body"><span class="label">Repo · askgina/plugins</span><span class="card__title">TypeScript SDK, CLI and plugins for using Gina over MCP</span></span>
+              </a>
+            </li>
+            <li class="reveal" style="--d: 120ms">
+              <a class="card card--text" href="https://github.com/askgina/os" target="_blank" rel="noopener">
+                <span class="card__body"><span class="label">Repo · askgina/os</span><span class="card__title">Self-hosted workspaces where agents propose payments and trades that a person approves</span></span>
+              </a>
+            </li>
+      </ul>
+      <a class="more" href="https://github.com/askgina" target="_blank" rel="noopener">More on GitHub</a>
     </section>
 
     <section aria-labelledby="videos">
@@ -129,7 +230,6 @@
               </a>
             </li>
             <li class="reveal" style="--d: 120ms">
-                          <li class="reveal" style="--d: 180ms">
               <a class="card" href="/writing/7-years-in-crypto/">
                 <img class="card__thumb" src="/images/writing/7-years-in-crypto/01-756b965f0920403445b429550a522b6a.jpg" alt="" loading="lazy" width="960" height="540">
                 <span class="card__body"><span class="label">Essay</span><span class="card__title">7 Years in Crypto</span></span>
