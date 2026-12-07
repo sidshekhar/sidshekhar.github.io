@@ -14,6 +14,8 @@ const path = require('path');
 const ROOT = __dirname;
 const SITE = 'https://www.sidshekhar.com';
 const AUTHOR = 'Sid Shekhar';
+const PERSON = { '@type': 'Person', '@id': SITE + '/#person', name: AUTHOR, url: SITE + '/' };
+const DEFAULT_IMAGE = '/images/og.png'; // share card for pages without their own image
 const ASSET_V = process.env.ASSET_V || 'w1';
 
 /* ---------- front matter ---------- */
@@ -188,10 +190,9 @@ const head = ({ title, description, canonical, image, jsonld, ogType }) => `<!DO
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(description)}">
   <meta property="og:url" content="${canonical}">
-  <meta property="og:site_name" content="${AUTHOR}">${
-  image ? `\n  <meta property="og:image" content="${SITE}${image}">` : ''
-}
-  <meta name="twitter:card" content="${image ? 'summary_large_image' : 'summary'}">
+  <meta property="og:site_name" content="${AUTHOR}">
+  <meta property="og:image" content="${SITE}${image || DEFAULT_IMAGE}">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:creator" content="@sidshekhar24">
   <link rel="alternate" type="application/rss+xml" title="Sid Shekhar — Writing" href="${SITE}/rss.xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -290,8 +291,8 @@ for (const post of posts) {
     description: post.description,
     datePublished: post.date,
     dateModified: post.date,
-    author: { '@type': 'Person', name: AUTHOR, url: SITE + '/' },
-    publisher: { '@type': 'Person', name: AUTHOR, url: SITE + '/' },
+    author: PERSON,
+    publisher: PERSON,
     mainEntityOfPage: { '@type': 'WebPage', '@id': SITE + post.url },
     url: SITE + post.url,
     keywords: post.tags.join(', '),
@@ -370,7 +371,7 @@ const indexJsonld = {
   '@type': 'Blog',
   name: `${AUTHOR} — Writing`,
   url: SITE + '/writing/',
-  author: { '@type': 'Person', name: AUTHOR, url: SITE + '/' },
+  author: PERSON,
   blogPost: posts.map((p) => ({
     '@type': 'BlogPosting',
     headline: p.title,
